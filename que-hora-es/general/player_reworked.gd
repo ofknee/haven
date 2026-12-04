@@ -3,6 +3,8 @@ extends CharacterBody2D
 @export var speed := 100.0
 @export var speed_boost := 1.5
 @onready var sprite: AnimatedSprite2D = $cat
+@onready var coll : CollisionShape2D = $CollisionShape2D
+@onready var collision_pos : Vector2 = coll.position
 
 var phasing := false
 
@@ -28,6 +30,8 @@ func _physics_process(_delta: float) -> void:
 	velocity = dir * speed * (speed_boost if phasing else 1.0)
 	move_and_slide()
 	_update_animation(dir)
+	
+	update_collisions(sprite.animation)
 
 func _update_animation(dir: Vector2) -> void:
 	if dir == Vector2.ZERO:
@@ -40,3 +44,16 @@ func _update_animation(dir: Vector2) -> void:
 	else:
 		sprite.flip_h = false
 		sprite.play("up" if dir.y < 0 else "down")
+		
+		
+func update_collisions(current_anim : String):
+	if current_anim == "up":
+		coll.position.y = collision_pos.y - 20
+		coll.position.x = collision_pos.x
+	elif sprite.flip_h == true:
+		coll.position.y = collision_pos.y
+		coll.position.x = collision_pos.x + 25
+	else:
+		coll.position = collision_pos
+		
+	
