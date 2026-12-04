@@ -7,12 +7,12 @@
 [ext_resource type="Script" uid="uid://bhexx6mj1xv3q" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd" id="4_cwgdg"]
 [ext_resource type="PackedScene" uid="uid://doy3ne58gjaqf" path="res://general/levels/level_2.tscn" id="5_hplon"]
 [ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="5_t36mh"]
-[ext_resource type="PackedScene" uid="uid://kdjnrp46owro" path="res://general/levels/level_3.tscn" id="6_cnjf0"]
+[ext_resource type="PackedScene" uid="uid://8tcdyn3p12d0" path="res://general/levels/level_3.tscn" id="6_cnjf0"]
 [ext_resource type="Texture2D" uid="uid://cuqb1nwkf4nnh" path="res://assets/ProgressBar/StraightBars_Spritesheet.png" id="6_cwgdg"]
 [ext_resource type="PackedScene" uid="uid://ca6mrwyjifsj3" path="res://general/levels/level_4.tscn" id="7_oqjgx"]
 [ext_resource type="Script" uid="uid://c4aq2o0tn2eej" path="res://general/ghost.gd" id="8_0vfjo"]
 [ext_resource type="Script" uid="uid://cci6d5jy10lp6" path="res://general/popup_instructions.gd" id="8_s7w8m"]
-[ext_resource type="PackedScene" uid="uid://b2rul00k2xi61" path="res://general/levels/level_5.tscn" id="8_w87xe"]
+[ext_resource type="PackedScene" uid="uid://ctpgilqf5q8da" path="res://general/levels/level_5.tscn" id="8_w87xe"]
 [ext_resource type="Texture2D" uid="uid://1vftfbk5u0ao" path="res://assets/ui/Sprout Lands - UI Pack - Basic pack/emojis-free/emoji style ui/inventory_Light_example_2.png" id="8_yvgs8"]
 [ext_resource type="FontFile" uid="uid://blqbusty1lapl" path="res://assets/ui/Sprout Lands - UI Pack - Basic pack/fonts/pixelFont-7-8x14-sproutLands.ttf" id="9_x0v65"]
 [ext_resource type="Texture2D" uid="uid://bq4v41o5ag3xb" path="res://assets/ui/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Sprite sheet for Basic Pack.png" id="11_6c2sp"]
@@ -67,6 +67,7 @@ script = ExtResource("3_8sj3o")
 levels = Array[PackedScene]([ExtResource("17_xpfft"), ExtResource("5_hplon"), ExtResource("6_cnjf0"), ExtResource("7_oqjgx"), ExtResource("8_w87xe")])
 
 [node name="level1" parent="TileMapLayer" unique_id=1572515335 instance=ExtResource("17_xpfft")]
+visible = false
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=902821499]
 physics_interpolation_mode = 1
