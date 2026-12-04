@@ -67,6 +67,7 @@ script = ExtResource("3_8sj3o")
 levels = Array[PackedScene]([ExtResource("17_xpfft"), ExtResource("5_hplon"), ExtResource("6_cnjf0"), ExtResource("7_oqjgx"), ExtResource("8_w87xe")])
 
 [node name="level1" parent="TileMapLayer" unique_id=1572515335 instance=ExtResource("17_xpfft")]
+visible = false
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=902821499]
 physics_interpolation_mode = 1
