@@ -8,20 +8,22 @@ var history: Array[Dictionary] = []
 var record_time: float = 0.0
 var playback_time: float = 0.0
 var recording := false
+var sprite_offset := Vector2.ZERO
 
 
 func _ready() -> void:
 	SignalBus.dialate_time.connect(start_recording)
 	SignalBus.time_finished.connect(stop_recording)
 	hide()
-	
-	
-	
+
+
 func start_recording() -> void:
 	history.clear()
 	record_time = 0.0
 	playback_time = 0.0
 	recording = true
+	# gap between the player's body and its sprite, so the player lands in the right spot
+	sprite_offset = player_sprite.global_position - player_sprite.get_parent().global_position
 	record_frame()
 	ghost_sprite.sprite_frames = player_sprite.sprite_frames
 	ghost_sprite.pause()
@@ -32,7 +34,7 @@ func start_recording() -> void:
 func stop_recording() -> void:
 	if not recording:
 		return
-	var last_position := ghost_sprite.global_position
+	var last_position := ghost_sprite.global_position - sprite_offset
 	recording = false
 	hide()
 	SignalBus.revert.emit(last_position)
@@ -69,15 +71,10 @@ func _process(delta: float) -> void:
 			)
 
 	ghost_sprite.animation = frame["animation"]
-	ghost_sprite.set_frame_and_progress(frame["frame"],frame["frame_progress"])
-#	ghost_sprite.texture = frame["texture"]
-#	ghost_sprite.hframes = frame["hframes"]
-#	ghost_sprite.vframes = frame["vframes"]
-	ghost_sprite.frame = frame["frame"]
+	ghost_sprite.set_frame_and_progress(frame["frame"], frame["frame_progress"])
 	ghost_sprite.flip_h = frame["flip_h"]
 	ghost_sprite.flip_v = frame["flip_v"]
 	ghost_sprite.offset = frame["offset"]
-	
 	ghost_sprite.centered = frame["centered"]
 	ghost_sprite.global_transform = ghost_transform
 
@@ -86,9 +83,6 @@ func record_frame() -> void:
 	history.append({
 		"time": record_time,
 		"transform": player_sprite.global_transform,
-#		"texture": player_sprite.texture,
-#		"hframes": player_sprite.hframes,
-#		"vframes": player_sprite.vframes,
 		"animation": player_sprite.animation,
 		"frame_progress": player_sprite.frame_progress,
 		"frame": player_sprite.frame,

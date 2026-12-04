@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bbtkhynfqgm7g"]
 
-[ext_resource type="Script" uid="uid://btmt3on07ds3r" path="res://general/player.gd" id="1_cvdqf"]
+[ext_resource type="Script" uid="uid://gexf7rkc0e2b" path="res://general/player_reworked.gd" id="1_cvdqf"]
 [ext_resource type="SpriteFrames" uid="uid://b6jfkujnibww6" path="res://resources/new_sprite_frames.tres" id="2_cvdqf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8o121"]
@@ -11,10 +11,9 @@ z_index = 1
 script = ExtResource("1_cvdqf")
 
 [node name="cat" type="AnimatedSprite2D" parent="." unique_id=610387042]
-position = Vector2(-12, -7)
+position = Vector2(12, -8)
 sprite_frames = ExtResource("2_cvdqf")
-animation = &"idle-right"
-flip_h = true
+animation = &"idle-up"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1663414437]
 position = Vector2(0, 6.25)

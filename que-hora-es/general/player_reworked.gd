@@ -1,0 +1,42 @@
+extends CharacterBody2D
+
+@export var speed := 100.0
+@export var speed_boost := 1.5
+@onready var sprite: AnimatedSprite2D = $cat
+
+var phasing := false
+
+func _ready() -> void:
+	SignalBus.dialate_time.connect(start_phase)
+	SignalBus.revert.connect(end_phase)
+
+func start_phase() -> void:
+	phasing = true
+
+func end_phase(last_position: Vector2) -> void:
+	if not phasing:
+		return
+	phasing = false
+	global_position = last_position
+	velocity = Vector2.ZERO
+
+func _physics_process(_delta: float) -> void:
+	if phasing and Input.is_action_just_pressed("ui_accept"):
+		SignalBus.time_finished.emit()
+
+	var dir := Input.get_vector("left", "right", "up", "down")
+	velocity = dir * speed * (speed_boost if phasing else 1.0)
+	move_and_slide()
+	_update_animation(dir)
+
+func _update_animation(dir: Vector2) -> void:
+	if dir == Vector2.ZERO:
+		sprite.stop()
+		return
+
+	if abs(dir.x) > abs(dir.y):
+		sprite.flip_h = dir.x > 0
+		sprite.play("left")
+	else:
+		sprite.flip_h = false
+		sprite.play("up" if dir.y < 0 else "down")
