@@ -9,8 +9,7 @@
 [ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="5_t36mh"]
 [ext_resource type="PackedScene" uid="uid://8tcdyn3p12d0" path="res://general/levels/level_3.tscn" id="6_cnjf0"]
 [ext_resource type="Texture2D" uid="uid://cuqb1nwkf4nnh" path="res://assets/ProgressBar/StraightBars_Spritesheet.png" id="6_cwgdg"]
-[ext_resource type="PackedScene" uid="uid://dehy4uhtd877a" path="res://general/levels/level_4.tscn" id="7_oqjgx"]
-[ext_resource type="Script" uid="uid://dxsmmi1upr6ug" path="res://general/progress_bar.gd" id="7_t36mh"]
+[ext_resource type="PackedScene" uid="uid://ca6mrwyjifsj3" path="res://general/levels/level_4.tscn" id="7_oqjgx"]
 [ext_resource type="Script" uid="uid://c4aq2o0tn2eej" path="res://general/ghost.gd" id="8_0vfjo"]
 [ext_resource type="Script" uid="uid://cci6d5jy10lp6" path="res://general/popup_instructions.gd" id="8_s7w8m"]
 [ext_resource type="PackedScene" uid="uid://ctpgilqf5q8da" path="res://general/levels/level_5.tscn" id="8_w87xe"]
@@ -127,7 +126,6 @@ stretch_margin_bottom = 5
 texture_under = SubResource("AtlasTexture_43hlm")
 texture_over = SubResource("AtlasTexture_8o121")
 texture_progress = SubResource("AtlasTexture_q1nve")
-script = ExtResource("7_t36mh")
 
 [node name="Timer" type="Timer" parent="UI/Control/TimeTimer/ProgressBar" unique_id=1169884365]
 process_callback = 0
