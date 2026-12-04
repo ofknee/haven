@@ -1,8 +1,10 @@
 extends Node2D
 
 @export var levels : Array[PackedScene]
-var instances : Array[Node] = []
+@export var transition: Control
+var instances : Array[Level] = []
 var current : Node
+var t: Tween
 
 func _ready() -> void:
 	# set levels up as nodes
@@ -11,6 +13,8 @@ func _ready() -> void:
 	#load starting level
 	Global.level_change.connect(update_level)
 	update_level(Global.level)   
+	transition.show()
+	transition.modulate.a = 0.0
 
 
 #shortcut to switch levels
@@ -23,10 +27,20 @@ func _unhandled_input(event: InputEvent) -> void:
 
 #redraw level map
 func update_level (new_level  : int):
-	var next = instances[new_level]
-	if next == current:
-		return   # out of bounds levels
-	if current:
-		remove_child(current)
-	current = next
-	add_child(current)
+	print("new level")
+	if t and t.is_running(): t.kill()
+	t = create_tween().set_trans(Tween.TRANS_QUINT)
+	t.set_ease(Tween.EASE_OUT).set_parallel(false)
+	t.tween_property(transition, "modulate:a", 1.0, 0.7)
+	t.tween_callback(func():
+		var next = instances[new_level]
+		if next == current:
+			return   # out of bounds levels
+		if current:
+			remove_child(current)
+		current = next
+		SignalBus.player_spawned_at.emit(current.get_spawn_pos())
+		add_child(current)
+		print("swapped")
+	)
+	t.tween_property(transition, "modulate:a", 0.0, 0.7)

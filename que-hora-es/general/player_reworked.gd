@@ -11,6 +11,9 @@ var phasing := false
 func _ready() -> void:
 	SignalBus.dialate_time.connect(start_phase)
 	SignalBus.revert.connect(end_phase)
+	SignalBus.player_spawned_at.connect(func(spawn_pos:Vector2):
+		self.global_position = spawn_pos
+	)
 
 func start_phase() -> void:
 	phasing = true

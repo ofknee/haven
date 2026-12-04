@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://b2rul00k2xi61"]
 
-[node name="level5" type="Node2D" unique_id=1599891713]
+[ext_resource type="Script" uid="uid://tjewr0qpnial" path="res://global/level.gd" id="1_w3rol"]
+
+[node name="level5" type="Node2D" unique_id=590457876]
+script = ExtResource("1_w3rol")
+metadata/_custom_type_script = "uid://tjewr0qpnial"
 
 [node name="Ground" type="TileMapLayer" parent="." unique_id=2087840727]
 

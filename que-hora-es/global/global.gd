@@ -20,4 +20,11 @@ signal level_change(new_level: int)
 var level : int:
 	set(val):
 		level = val
+		# transition_to_scene(level)
 		level_change.emit(val)
+
+
+func transition_to_scene(scene_name: SceneDatabase.Scene) -> void:
+	var packed_scene := SceneDatabase.get_scene(scene_name)
+	get_tree().change_scene_to_packed(packed_scene)
+	pass
