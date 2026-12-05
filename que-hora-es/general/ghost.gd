@@ -14,8 +14,17 @@ var sprite_offset := Vector2.ZERO
 func _ready() -> void:
 	SignalBus.dialate_time.connect(start_recording)
 	SignalBus.time_finished.connect(stop_recording)
+	SignalBus.player_spawned_at.connect(_on_level_spawned)
 	hide()
+	
+	SignalBus.level_spawned.connect(_on_level_spawned)
 
+func _on_level_spawned(spawn_position: Vector2) -> void:
+	if not recording:
+		return
+
+	ghost_sprite.global_position = spawn_position + sprite_offset
+	SignalBus.time_finished.emit()
 
 func start_recording() -> void:
 	history.clear()

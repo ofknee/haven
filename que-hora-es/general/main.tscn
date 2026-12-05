@@ -25,6 +25,7 @@
 [ext_resource type="Script" uid="uid://csd1o4wbxqev5" path="res://general/health.gd" id="20_pek7l"]
 [ext_resource type="Texture2D" uid="uid://cg6dva8chvm33" path="res://assets/ui/Sprout Lands - UI Pack - Basic pack/emojis-free/emoji style ui/Inventory_Herat_Spritesheet.png" id="21_kh6om"]
 [ext_resource type="AudioStream" uid="uid://cmfydrp6bi5gk" path="res://assets/music/freesound_community-angry-cat-meow-82091.mp3" id="22_kh6om"]
+[ext_resource type="Script" uid="uid://8dmxxiorbp5l" path="res://woodcount_richtext.gd" id="23_sfglb"]
 
 [sub_resource type="Resource" id="Resource_0vfjo"]
 script = ExtResource("5_t36mh")
@@ -267,6 +268,21 @@ stretch_mode = 4
 
 [node name="Hurt" type="AudioStreamPlayer" parent="UI/Health" unique_id=1787460989]
 stream = ExtResource("22_kh6om")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="UI" unique_id=2079087153]
+offset_left = -3.0
+offset_top = -7.0
+offset_right = 151.0
+offset_bottom = 53.0
+theme_override_colors/font_outline_color = Color(0.6666667, 0.4745098, 0.34901962, 1)
+theme_override_constants/line_separation = 4
+theme_override_constants/outline_size = 4
+theme_override_fonts/normal_font = ExtResource("9_x0v65")
+theme_override_font_sizes/normal_font_size = 11
+text = "xx / 15 wood collected"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("23_sfglb")
 
 [node name="Ghost" type="Node2D" parent="." unique_id=376190932 node_paths=PackedStringArray("player_sprite")]
 modulate = Color(1.836, 4.144, 3.837, 0.714)

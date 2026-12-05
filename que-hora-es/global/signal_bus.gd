@@ -14,3 +14,5 @@ signal player_hurt
 signal player_spawned_at(pos:Vector2)
 @warning_ignore("unused_signal")
 signal player_died()
+
+signal level_spawned(spawn_position: Vector2)
