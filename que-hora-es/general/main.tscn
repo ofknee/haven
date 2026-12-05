@@ -20,6 +20,8 @@
 [ext_resource type="SpriteFrames" uid="uid://b6jfkujnibww6" path="res://resources/new_sprite_frames.tres" id="14_8sj3o"]
 [ext_resource type="PackedScene" uid="uid://bktrmci6wcc4e" path="res://general/cover.tscn" id="14_mcu5j"]
 [ext_resource type="PackedScene" uid="uid://b1fdba0eysqiy" path="res://general/levels/level_1.tscn" id="17_xpfft"]
+[ext_resource type="AudioStream" uid="uid://cq5ror71s5iv3" path="res://assets/music/kenney_ui-audio/Audio/click1.ogg" id="18_oqjgx"]
+[ext_resource type="AudioStream" uid="uid://ck4w7o5gc1r1" path="res://assets/music/kenney_ui-audio/Audio/switch1.ogg" id="19_w87xe"]
 
 [sub_resource type="Resource" id="Resource_0vfjo"]
 script = ExtResource("5_t36mh")
@@ -58,9 +60,10 @@ y_sort_enabled = true
 stream = ExtResource("1_8sj3o")
 autoplay = true
 
-[node name="Player" parent="." unique_id=77730844 groups=["player"] instance=ExtResource("2_xilss")]
+[node name="Player" parent="." unique_id=77730844 node_paths=PackedStringArray("instructions_popup") groups=["player"] instance=ExtResource("2_xilss")]
 unique_name_in_owner = true
 y_sort_enabled = true
+instructions_popup = NodePath("../UI/HUD/PopupInstructions")
 
 [node name="TileMapLayer" type="Node2D" parent="." unique_id=1602380198 node_paths=PackedStringArray("transition")]
 y_sort_enabled = true
@@ -152,7 +155,8 @@ theme_override_constants/margin_top = 15
 theme_override_constants/margin_right = 15
 theme_override_constants/margin_bottom = 15
 script = ExtResource("8_s7w8m")
-text_list = Array[String](["I used to live in a clock... until the particle accelerator next door exploded.", "Now, I experience time differently and can manipulate relativity to move faster than time.", "Be careful! When my ability runs out, I return to my \"real-time\" self.", "Collect wood chips to rebuild my clock!", "Don't get trapped, dont die (we cats don't actually have 9 lives...), and good luck!!"])
+text_list = Array[String](["press x", "i lived in clock tower until it exploded - now i can manipulate time!", "but i miss my clock, i want to rebuild it...", "this area is very perilous, so wood good, spikes yikes got it?", "if you enter a trapped area, you will not be able to exit without triggering the spikes", "UNLESS..... you use super secret ability before going in", "when activated: i can go faster than the fabric of reality allows", "and when i'm ready or my stamina runs out, i bounce back to my \"real time\" self!", "but if my real time self catches up with me in a trapped area..... cooked."])
+characters_per_second = 30.0
 
 [node name="NinePatchRect" type="NinePatchRect" parent="UI/HUD/PopupInstructions" unique_id=1262366837]
 layout_mode = 2
@@ -170,9 +174,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 15
+theme_override_constants/margin_left = 25
 theme_override_constants/margin_top = 15
-theme_override_constants/margin_right = 15
+theme_override_constants/margin_right = 25
 theme_override_constants/margin_bottom = 15
 
 [node name="RichTextLabel" type="RichTextLabel" parent="UI/HUD/PopupInstructions/NinePatchRect/MarginContainer" unique_id=62157699]
@@ -201,6 +205,12 @@ offset_transform_position = Vector2(-10, -10)
 shortcut = SubResource("Shortcut_4srqi")
 texture_normal = SubResource("AtlasTexture_teyov")
 texture_pressed = SubResource("AtlasTexture_4rilo")
+
+[node name="Text" type="AudioStreamPlayer2D" parent="UI/HUD/PopupInstructions" unique_id=1308417724]
+stream = ExtResource("18_oqjgx")
+
+[node name="Next" type="AudioStreamPlayer2D" parent="UI/HUD/PopupInstructions" unique_id=1768934125]
+stream = ExtResource("19_w87xe")
 
 [node name="LevelTransition" type="Control" parent="UI" unique_id=327290509]
 visible = false

@@ -1,6 +1,8 @@
 extends CharacterBody2D
 class_name Player
 
+@export var instructions_popup: Control
+
 @export var speed := 100.0
 @export var speed_boost := 1.5
 @onready var sprite: AnimatedSprite2D = $cat
@@ -28,6 +30,9 @@ func end_phase(last_position: Vector2) -> void:
 	velocity = Vector2.ZERO
 
 func _physics_process(_delta: float) -> void:
+	if is_instance_valid(instructions_popup) and instructions_popup.is_visible_in_tree():
+		velocity = Vector2.ZERO
+		return
 	if phasing:
 		if Input.is_action_just_pressed("ui_accept"):
 			SignalBus.time_finished.emit()

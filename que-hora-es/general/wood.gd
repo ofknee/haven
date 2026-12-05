@@ -93,7 +93,7 @@ func _spawn_plus_one() -> void:
 	var label := Label.new()
 	label.text = "+1"
 	label.z_index = 20
-	label.modulate = Color(1.0, 0.95, 0.7)
+	label.modulate = Color(0.856, 0.584, 0.342, 1.0)
 	label.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	label.add_theme_font_override("font", plus_one_font)
 	label.add_theme_color_override("font_outline_color", Color(0.35, 0.2, 0.1))
