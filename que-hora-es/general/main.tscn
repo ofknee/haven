@@ -330,6 +330,10 @@ animation = &"down"
 
 [node name="CanvasLayer" parent="." unique_id=1488366219 instance=ExtResource("14_mcu5j")]
 visible = false
+hits_to_trigger = null
+pause_game = null
+final_level = null
+start_level = null
 
 [connection signal="pressed" from="UI/HUD/PopupInstructions/ExitButton" to="UI/HUD/PopupInstructions" method="_on_exit_button_pressed"]
 

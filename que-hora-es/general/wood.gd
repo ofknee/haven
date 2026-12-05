@@ -2,7 +2,7 @@ extends Area2D
 
 @export var bob_height: float = 5.0
 @export var bob_speed: float = 2.0
-@export var magnet_range: float = 60.0
+@export var magnet_range: float = 20.0
 @export var magnet_speed: float = 140.0
 @export var pop_scale: float = 1.5
 @export var show_plus_one: bool = true
