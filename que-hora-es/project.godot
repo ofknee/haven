@@ -25,10 +25,16 @@ Global="*uid://85y13nrqlgla"
 
 window/size/viewport_width=576
 window/size/viewport_height=324
+window/size/viewport_width=576
+window/size/viewport_height=324
+
 window/size/mode=1
-window/size/mode.editor=0
+
+
+
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
 
 [editor_plugins]
 
