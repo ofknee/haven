@@ -22,6 +22,8 @@
 [ext_resource type="PackedScene" uid="uid://b1fdba0eysqiy" path="res://general/levels/level_1.tscn" id="17_xpfft"]
 [ext_resource type="AudioStream" uid="uid://cq5ror71s5iv3" path="res://assets/music/kenney_ui-audio/Audio/click1.ogg" id="18_oqjgx"]
 [ext_resource type="AudioStream" uid="uid://ck4w7o5gc1r1" path="res://assets/music/kenney_ui-audio/Audio/switch1.ogg" id="19_w87xe"]
+[ext_resource type="Script" uid="uid://csd1o4wbxqev5" path="res://general/health.gd" id="20_pek7l"]
+[ext_resource type="Texture2D" uid="uid://cg6dva8chvm33" path="res://assets/ui/Sprout Lands - UI Pack - Basic pack/emojis-free/emoji style ui/Inventory_Herat_Spritesheet.png" id="21_kh6om"]
 
 [sub_resource type="Resource" id="Resource_0vfjo"]
 script = ExtResource("5_t36mh")
@@ -53,6 +55,10 @@ region = Rect2(837, 100, 22, 24)
 atlas = ExtResource("11_6c2sp")
 region = Rect2(869, 100, 22, 24)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_xt0cb"]
+atlas = ExtResource("21_kh6om")
+region = Rect2(4, 54, 23, 20)
+
 [node name="main" type="Node2D" unique_id=870418785]
 y_sort_enabled = true
 
@@ -64,6 +70,7 @@ autoplay = true
 unique_name_in_owner = true
 y_sort_enabled = true
 instructions_popup = NodePath("../UI/HUD/PopupInstructions")
+max_health = 3
 
 [node name="TileMapLayer" type="Node2D" parent="." unique_id=1602380198 node_paths=PackedStringArray("transition")]
 y_sort_enabled = true
@@ -229,6 +236,32 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
+
+[node name="Health" type="HBoxContainer" parent="UI" unique_id=396939814]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -96.0
+offset_top = 14.0
+offset_right = -19.0
+offset_bottom = 34.0
+grow_horizontal = 0
+script = ExtResource("20_pek7l")
+
+[node name="Heart3" type="TextureRect" parent="UI/Health" unique_id=1163103411]
+layout_mode = 2
+texture = SubResource("AtlasTexture_xt0cb")
+stretch_mode = 4
+
+[node name="Heart2" type="TextureRect" parent="UI/Health" unique_id=1151253534]
+layout_mode = 2
+texture = SubResource("AtlasTexture_xt0cb")
+stretch_mode = 4
+
+[node name="Heart1" type="TextureRect" parent="UI/Health" unique_id=550317475]
+layout_mode = 2
+texture = SubResource("AtlasTexture_xt0cb")
+stretch_mode = 4
 
 [node name="Ghost" type="Node2D" parent="." unique_id=376190932 node_paths=PackedStringArray("player_sprite")]
 modulate = Color(1.836, 4.144, 3.837, 0.714)
