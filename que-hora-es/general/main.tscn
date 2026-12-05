@@ -3,6 +3,7 @@
 [ext_resource type="AudioStream" uid="uid://bev2bskiixahp" path="res://assets/music/Troubadeck 32 Perserverance.ogg" id="1_8sj3o"]
 [ext_resource type="PackedScene" uid="uid://bbtkhynfqgm7g" path="res://general/player.tscn" id="2_xilss"]
 [ext_resource type="Script" uid="uid://c6ooomoh4gsvd" path="res://general/tile_map_layer.gd" id="3_8sj3o"]
+[ext_resource type="AudioStream" uid="uid://dy23xg6hbdmar" path="res://assets/music/dragon-studio-whoosh-cinematic-376875.mp3" id="3_crh2d"]
 [ext_resource type="Script" uid="uid://bd046eokvcnu2" path="res://addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd" id="3_ws5ps"]
 [ext_resource type="Script" uid="uid://bhexx6mj1xv3q" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd" id="4_cwgdg"]
 [ext_resource type="PackedScene" uid="uid://doy3ne58gjaqf" path="res://general/levels/level_2.tscn" id="5_hplon"]
@@ -72,7 +73,7 @@ autoplay = true
 unique_name_in_owner = true
 y_sort_enabled = true
 instructions_popup = NodePath("../UI/HUD/PopupInstructions")
-max_health = 9
+whoosh_sound = ExtResource("3_crh2d")
 
 [node name="TileMapLayer" type="Node2D" parent="." unique_id=1602380198 node_paths=PackedStringArray("transition")]
 y_sort_enabled = true

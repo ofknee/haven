@@ -5,7 +5,11 @@ const FALL_TIME := 0.26
 const FALL_DISTANCE := 18.0
 
 @onready var hurt_sound: AudioStreamPlayer = $Hurt
-@onready var hearts: Array[TextureRect] = [$Heart1, $Heart2, $Heart3]
+@onready var hearts: Array[TextureRect] = [
+	$Heart1, $Heart2, $Heart3,
+	$Heart4, $Heart5, $Heart6,
+	$Heart7, $Heart8, $Heart9,
+] # kachow
 @onready var shown_health: int = hearts.size()
 
 var start_positions: Array[Vector2] = []
