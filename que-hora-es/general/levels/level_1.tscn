@@ -30,6 +30,7 @@ tile_map_data = PackedByteArray("AAD5//z/AAAdAAsAAAD5//3/AAAcAAQAAAD6//z/AAADABE
 tile_set = ExtResource("1_6r2cq")
 
 [node name="SPikes" type="TileMapLayer" parent="." unique_id=710790870]
+tile_map_data = PackedByteArray("AAAOAAoAAAAiABsAAAAOAAsAAAAfABsAAAAPAAoAAAAcABoAAAAPAAsAAAAbAB0AAAAPAAwAAAAfABsAAAAQAAoAAAAqAB0AAAAQAAsAAAAlACEAAAAQAAwAAAAcAB4AAAARAAoAAAAqABsAAAARAAsAAAAjAB4AAAARAAwAAAAcAB4AAAASAAoAAAAeABsAAAASAAsAAAApABwAAAASAAwAAAAgABwAAAAUAAoAAAAiABwAAAAUAAsAAAAbAB4AAAAVAAoAAAAcABoAAAAVAAsAAAAhABwAAAAWAAoAAAAdABoAAAAWAAsAAAAeAB0AAAA=")
 tile_set = ExtResource("1_6r2cq")
 
 [node name="Wall" type="TileMapLayer" parent="." unique_id=191761088]
@@ -61,13 +62,13 @@ tile_set = ExtResource("1_6r2cq")
 [node name="Other Props2" type="TileMapLayer" parent="." unique_id=1935796973]
 z_index = 1
 y_sort_enabled = true
-tile_map_data = PackedByteArray("AAABAP//GgACABwAAAABAP7/GgABABsAAAADAP7/GgADABwAAAASAAAAGgACAB0AAAAVAAkAGgACAB4AAAAUAAgAGgACAB4AAAAOAAgAGgADAB0AAAARAAsAAAAjAB4AAAAQAAsAAAAlACEAAAAPAAoAAAAcABoAAAAOAAoAAAAiABsAAAATAAUAGgABABsAAAAUAAUAGgAGAB4AAAAPAAgAGgAGAB4AABAVAP//GgAKABwAAAD+/wAAGgASAB0AAAARAAoAAAAqABsAAAAQAAoAAAAqAB0AAAAPAAsAAAAbAB0AAAASAAsAAAApABwAAAASAAwAAAAgABwAAAARAAwAAAAcAB4AAAAQAAwAAAAcAB4AAAASAAoAAAAeABsAAAAOAAsAAAAfABsAAAAPAAwAAAAfABsAAAAWAAoAAAAdABoAAAAVAAoAAAAcABoAAAAUAAoAAAAiABwAAAAUAAsAAAAbAB4AAAAVAAsAAAAhABwAAAAWAAsAAAAeAB0AAAA=")
+tile_map_data = PackedByteArray("AAABAP//GgACABwAAAABAP7/GgABABsAAAADAP7/GgADABwAAAASAAAAGgACAB0AAAAVAAkAGgACAB4AAAAUAAgAGgACAB4AAAAOAAgAGgADAB0AAAATAAUAGgABABsAAAAUAAUAGgAGAB4AAAAPAAgAGgAGAB4AABAVAP//GgAKABwAAAD+/wAAGgASAB0AAAA=")
 tile_set = ExtResource("1_6r2cq")
 
 [node name="Interactive2" type="TileMapLayer" parent="." unique_id=219130723]
 z_index = 1
 y_sort_enabled = true
-tile_map_data = PackedByteArray("AAAOAPf/AAAAAAAAAwASAAYAAAAAAAAAAQATAAYAAAAAAAAAAQAUAAYAAAAAAAAAAQAVAAYAAAAAAAAAAQAWAAYAAAAAAAAAAQAVAAkAAAAAAAAAAQAWAAkAAAAAAAAAAQAPAAkAAAAAAAAAAQAOAAkAAAAAAAAAAQAQAAcAAAAAAAAAAgAVAAgAAAAAAAAAAgAVAAsAAAAAAAAAAgARAAsAAAAAAAAAAgAEAAEAAAAAAAAAAgAKAP7/AAAAAAAAAgANAP3/AAAAAAAAAQAOAP3/AAAAAAAAAQAPAP3/AAAAAAAAAQA=")
+tile_map_data = PackedByteArray("AAAOAPf/AAAAAAAAAwASAAYAAAAAAAAAAQATAAYAAAAAAAAAAQAUAAYAAAAAAAAAAQAVAAYAAAAAAAAAAQAWAAYAAAAAAAAAAQAQAAcAAAAAAAAAAgAVAAgAAAAAAAAAAgAVAAsAAAAAAAAAAgARAAsAAAAAAAAAAgAEAAEAAAAAAAAAAgAKAP7/AAAAAAAAAgANAP3/AAAAAAAAAQAOAP3/AAAAAAAAAQAPAP3/AAAAAAAAAQAOAAkAAAAAAAAAAQAPAAkAAAAAAAAAAQA=")
 tile_set = ExtResource("2_4ej0i")
 
 [node name="SpawnPoint" type="Marker2D" parent="." unique_id=1047060956]
@@ -149,23 +150,21 @@ text = "and Space to bounce back"
 fit_content = true
 
 [connection signal="body_entered" from="Interactive/Spike" to="Interactive/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@143440" to="Interactive/@Area2D@143440" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@143441" to="Interactive/@Area2D@143441" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143444" to="Interactive2/@Area2D@143444" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143445" to="Interactive2/@Area2D@143445" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143446" to="Interactive2/@Area2D@143446" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143447" to="Interactive2/@Area2D@143447" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143448" to="Interactive2/@Area2D@143448" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143449" to="Interactive2/@Area2D@143449" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143450" to="Interactive2/@Area2D@143450" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143451" to="Interactive2/@Area2D@143451" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143452" to="Interactive2/@Area2D@143452" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/Wood" to="Interactive2/Wood" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143453" to="Interactive2/@Area2D@143453" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143454" to="Interactive2/@Area2D@143454" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143455" to="Interactive2/@Area2D@143455" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143456" to="Interactive2/@Area2D@143456" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143457" to="Interactive2/@Area2D@143457" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@155632" to="Interactive/@Area2D@155632" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@155633" to="Interactive/@Area2D@155633" method="_on_body_entered"]
 [connection signal="body_entered" from="Interactive2/Spike" to="Interactive2/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143465" to="Interactive2/@Area2D@143465" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@143466" to="Interactive2/@Area2D@143466" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155634" to="Interactive2/@Area2D@155634" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155635" to="Interactive2/@Area2D@155635" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155636" to="Interactive2/@Area2D@155636" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155637" to="Interactive2/@Area2D@155637" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/Wood" to="Interactive2/Wood" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155642" to="Interactive2/@Area2D@155642" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155643" to="Interactive2/@Area2D@155643" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155644" to="Interactive2/@Area2D@155644" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155645" to="Interactive2/@Area2D@155645" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155646" to="Interactive2/@Area2D@155646" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155647" to="Interactive2/@Area2D@155647" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155648" to="Interactive2/@Area2D@155648" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@155649" to="Interactive2/@Area2D@155649" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@161547" to="Interactive2/@Area2D@161547" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@161548" to="Interactive2/@Area2D@161548" method="_on_body_entered"]
