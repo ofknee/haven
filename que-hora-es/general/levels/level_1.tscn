@@ -134,10 +134,10 @@ horizontal_alignment = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 542.0
-offset_top = 91.0
-offset_right = 1139.5
-offset_bottom = 143.0
+offset_left = 534.0
+offset_top = 266.0
+offset_right = 1131.5
+offset_bottom = 318.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
@@ -145,28 +145,27 @@ size_flags_vertical = 3
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
 theme_override_fonts/normal_font = ExtResource("6_fln7n")
-text = "and Space to
-bounce back"
+text = "and Space to bounce back"
 fit_content = true
 
 [connection signal="body_entered" from="Interactive/Spike" to="Interactive/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@77818" to="Interactive/@Area2D@77818" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@77819" to="Interactive/@Area2D@77819" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@86406" to="Interactive/@Area2D@86406" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@86407" to="Interactive/@Area2D@86407" method="_on_body_entered"]
 [connection signal="body_entered" from="Interactive2/Spike" to="Interactive2/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77820" to="Interactive2/@Area2D@77820" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77821" to="Interactive2/@Area2D@77821" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77822" to="Interactive2/@Area2D@77822" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77823" to="Interactive2/@Area2D@77823" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77824" to="Interactive2/@Area2D@77824" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77825" to="Interactive2/@Area2D@77825" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77826" to="Interactive2/@Area2D@77826" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77827" to="Interactive2/@Area2D@77827" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77828" to="Interactive2/@Area2D@77828" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77829" to="Interactive2/@Area2D@77829" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77830" to="Interactive2/@Area2D@77830" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86408" to="Interactive2/@Area2D@86408" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86409" to="Interactive2/@Area2D@86409" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86410" to="Interactive2/@Area2D@86410" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86411" to="Interactive2/@Area2D@86411" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86412" to="Interactive2/@Area2D@86412" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86413" to="Interactive2/@Area2D@86413" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86414" to="Interactive2/@Area2D@86414" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86415" to="Interactive2/@Area2D@86415" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86416" to="Interactive2/@Area2D@86416" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86417" to="Interactive2/@Area2D@86417" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86418" to="Interactive2/@Area2D@86418" method="_on_body_entered"]
 [connection signal="body_entered" from="Interactive2/Wood" to="Interactive2/Wood" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77831" to="Interactive2/@Area2D@77831" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77832" to="Interactive2/@Area2D@77832" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77833" to="Interactive2/@Area2D@77833" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77834" to="Interactive2/@Area2D@77834" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@77835" to="Interactive2/@Area2D@77835" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86419" to="Interactive2/@Area2D@86419" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86420" to="Interactive2/@Area2D@86420" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86421" to="Interactive2/@Area2D@86421" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86422" to="Interactive2/@Area2D@86422" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@86423" to="Interactive2/@Area2D@86423" method="_on_body_entered"]
