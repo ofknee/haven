@@ -56,6 +56,7 @@ script = ExtResource("1_id88g")
 shape = SubResource("RectangleShape2D_8o121")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1828141065]
+z_index = -1
 sprite_frames = SubResource("SpriteFrames_43hlm")
 frame = 4
 frame_progress = 1.0
