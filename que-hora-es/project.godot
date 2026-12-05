@@ -20,20 +20,17 @@ config/icon="res://icon.svg"
 PhantomCameraManager="*uid://duq6jhf6unyis"
 SignalBus="*uid://coiwpx2bk48os"
 Global="*uid://85y13nrqlgla"
+SceneDatabase="*uid://e6juhs1oiu6h"
 
 [display]
 
 window/size/viewport_width=576
 window/size/viewport_height=324
-window/size/viewport_width=576
-window/size/viewport_height=324
 
 window/size/mode=1
-
-
-
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+window/size/mode.editor=0
 
 
 [editor_plugins]
@@ -104,6 +101,10 @@ back_level={
 "events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":79,"key_label":0,"unicode":111,"location":0,"echo":false,"script":null)
 ]
 }
+
+[layer_names]
+
+2d_physics/layer_1="Player"
 
 [physics]
 

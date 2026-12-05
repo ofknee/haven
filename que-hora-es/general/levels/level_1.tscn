@@ -1,10 +1,19 @@
 [gd_scene format=4 uid="uid://b1fdba0eysqiy"]
 
 [ext_resource type="TileSet" uid="uid://bm4afay5iq6fq" path="res://assets/new tileset/asset packs/Epic RPG World - Ancient Ruins/Tilesets/Ancient Ruins.tres" id="1_6r2cq"]
+[ext_resource type="Script" uid="uid://tjewr0qpnial" path="res://global/level.gd" id="1_ypr4c"]
 [ext_resource type="TileSet" uid="uid://b7dciyk42en35" path="res://resources/scene.tres" id="2_4ej0i"]
+[ext_resource type="Script" uid="uid://b4t8tj2w1uipq" path="res://general/levels/next_level_area.gd" id="4_a7oyw"]
+[ext_resource type="Texture2D" uid="uid://t6u6wncf8d4s" path="res://exports/v1/index.icon.png" id="5_dt1jo"]
 
-[node name="level1" type="Node2D" unique_id=1572515335]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gkedh"]
+size = Vector2(70, 68)
+
+[node name="level1" type="Node2D" unique_id=914184633 node_paths=PackedStringArray("spawnpoint")]
 y_sort_enabled = true
+script = ExtResource("1_ypr4c")
+spawnpoint = NodePath("SpawnPoint")
+metadata/_custom_type_script = "uid://tjewr0qpnial"
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=744263353]
 custom_maximum_size = Vector2(10000, 10000)
@@ -32,18 +41,6 @@ z_index = 1
 tile_map_data = PackedByteArray("AAD+//z/GgAWABUAAAATAP3/GgAPABUAAAAHAAAAGgAmABIAAAAIAP//GgAmAAwAAAAAAAAAGgAmAAwAAAD//wEAGgApAAgAAAD9/wAAGgApAAgAAAAQAP3/GgApAAgAAAAPAAEAGgAWAAQAAAA=")
 tile_set = ExtResource("1_6r2cq")
 
-<<<<<<< Updated upstream
-[node name="Other Props" type="TileMapLayer" parent="." unique_id=430999077]
-z_index = 1
-y_sort_enabled = true
-tile_set = ExtResource("1_6r2cq")
-
-[node name="Interactive" type="TileMapLayer" parent="." unique_id=640233099]
-z_index = 1
-y_sort_enabled = true
-tile_map_data = PackedByteArray("AAANAP3/AAAAAAAAAQAOAP3/AAAAAAAAAQAPAP3/AAAAAAAAAQAOAPf/AAAAAAAAAwA=")
-tile_set = ExtResource("2_4ej0i")
-=======
 [node name="Water" type="TileMapLayer" parent="." unique_id=644959502]
 tile_map_data = PackedByteArray("AAAMAPX/HwAKAAAAAAAMAPb/HwAKAAEAAAAMAPf/HwAKAAIAAAAQAPX/HwAKAAAAAAAQAPb/HwAKAAEAAAAQAPf/HwAKAAIAAAAQAPj/HwAKAAMAAAARAPX/IAAKAAAAAAARAPb/HwAKAAEAAAARAPf/HwAKAAIAAAARAPj/HwAKAAMAAAALAPX/HwAKAAAAAAALAPb/HwAKAAEAAAALAPf/HwAKAAIAAAAKAPX/IAABAAAAAAASAPX/IAABAAUAAAASAPb/IAABAAYAAAASAPf/IAABAAcAAAASAPj/IAABAAgAAAAKAPb/IAABAAEAAAAKAPf/IAABAAIAAAAKAPT/IAABAAQAAAALAPT/BQAOABQAAAAMAPT/IAAKAAAAAAANAPT/IAAKAAAAAAAOAPT/IAAKAAAAAAANAPX/IAAKAAAAAAAOAPX/IAAKAAAAAAAPAPX/IAAKAAAAAAAPAPT/IAAKAAAAAAAQAPT/IAAKAAAAAAARAPT/BQAXAAsAAAAMAPP/BQANABUAAAALAPP/BQAOAB4AAAANAPP/BQAAAAEAAAAOAPP/BQAFABYAAAAPAPP/BQAXAAwAAAAQAPP/BQAXAAwAAAAMAPL/BQAOABYAAAAOAPL/BQAOABkAAAANAPL/BQAXAAwAAAARAPP/BQAXAAoAAAASAPT/BQAXAAoAAAAKAPj/IAABAAMAAAALAPj/HwAKAAMAAAAMAPj/HwAKAAMAAAAJAPn/BAAWABAAAAAJAPr/BAAXABsAAAAKAPn/BAAAAAEAAAAKAPr/BAAWABUAAAALAPn/BAAAAAEAAAALAPr/BAAWAB0AAAAMAPn/BAAYABYAAAAMAPr/BAAWABUAAAAJAPj/BAAOABYAAAATAPn/BAAWABAAABASAPn/BAAAAAEAABARAPn/BAAAAAEAABAQAPn/BAAYABYAABATAPr/BAAXABsAABASAPr/BAAWABUAABARAPr/BAAWAB0AABAQAPr/BAAWABUAABATAPj/BAAOABkAAAAHAPT/AQAkADgAAAAHAPP/AQAkADgAAAAHAPL/AQAkADgAAAAHAPH/AQAkADcAAAAVAPT/AQAoADgAAAAVAPP/AQAoADgAAAAVAPL/AQAoADgAAAAVAPH/AQAoADcAAAAUAPD/AQAnADYAAAAUAPH/AQAnADcAAAAIAPH/AQAlADcAAAAJAPH/AQAmADcAAAAKAPH/AQAnADcAAAALAPH/AQAmADYAAAAMAPH/AQArADcAAAANAPH/AQAsADcAAAAOAPH/AQAtADcAAAAPAPH/AQAmADYAAAAQAPH/AQAmADYAAAARAPH/AQAmADYAAAASAPD/AQAlADYAAAASAPH/AQAlADcAAAATAPD/AQAmADYAAAATAPH/AQAmADcAAAAIAPD/AQAlADYAAAAJAPD/AQAmADYAAAAKAPD/AQAnADYAAAALAPD/AQAoADYAAAAMAPD/AQArADYAAAANAPD/AQAsADYAAAAOAPD/AQAtADYAAAA=")
 tile_set = ExtResource("1_6r2cq")
@@ -60,22 +57,19 @@ y_sort_enabled = true
 tile_map_data = PackedByteArray("AAANAP3/AAAAAAAAAQAOAP3/AAAAAAAAAQAPAP3/AAAAAAAAAQAOAPf/AAAAAAAAAwASAAYAAAAAAAAAAQATAAYAAAAAAAAAAQAUAAYAAAAAAAAAAQAVAAYAAAAAAAAAAQAWAAYAAAAAAAAAAQAVAAkAAAAAAAAAAQAWAAkAAAAAAAAAAQAPAAkAAAAAAAAAAQAOAAkAAAAAAAAAAQAQAAcAAAAAAAAAAgAVAAgAAAAAAAAAAgAVAAsAAAAAAAAAAgARAAsAAAAAAAAAAgAFAP//AAAAAAAAAgAKAAAAAAAAAAAAAgA=")
 tile_set = ExtResource("2_4ej0i")
 
-[connection signal="body_entered" from="Interactive/Spike" to="Interactive/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@142867" to="Interactive/@Area2D@142867" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@142868" to="Interactive/@Area2D@142868" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147144" to="Interactive/@Area2D@147144" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147145" to="Interactive/@Area2D@147145" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147146" to="Interactive/@Area2D@147146" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147147" to="Interactive/@Area2D@147147" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147148" to="Interactive/@Area2D@147148" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147154" to="Interactive/@Area2D@147154" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147155" to="Interactive/@Area2D@147155" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147156" to="Interactive/@Area2D@147156" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147157" to="Interactive/@Area2D@147157" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/Wood" to="Interactive/Wood" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147158" to="Interactive/@Area2D@147158" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147159" to="Interactive/@Area2D@147159" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147160" to="Interactive/@Area2D@147160" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147161" to="Interactive/@Area2D@147161" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@147162" to="Interactive/@Area2D@147162" method="_on_body_entered"]
->>>>>>> Stashed changes
+[node name="SpawnPoint" type="Marker2D" parent="." unique_id=1047060956]
+
+[node name="NextLevelArea" type="Area2D" parent="." unique_id=651919957]
+position = Vector2(361, 6)
+script = ExtResource("4_a7oyw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NextLevelArea" unique_id=1551008081]
+shape = SubResource("RectangleShape2D_gkedh")
+
+[node name="TextureRect" type="TextureRect" parent="NextLevelArea" unique_id=2076848934]
+offset_left = -35.0
+offset_top = -33.0
+offset_right = 93.0
+offset_bottom = 95.0
+scale = Vector2(0.5334086, 0.5334086)
+texture = ExtResource("5_dt1jo")
