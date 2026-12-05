@@ -29,12 +29,10 @@ tile_set = ExtResource("1_6r2cq")
 
 [node name="Tree" type="TileMapLayer" parent="." unique_id=52478306]
 z_index = 1
+tile_map_data = PackedByteArray("AAD+//z/GgAWABUAAAATAP3/GgAPABUAAAAHAAAAGgAmABIAAAAIAP//GgAmAAwAAAAAAAAAGgAmAAwAAAD//wEAGgApAAgAAAD9/wAAGgApAAgAAAAQAP3/GgApAAgAAAAPAAEAGgAWAAQAAAA=")
 tile_set = ExtResource("1_6r2cq")
 
-[node name="Water" type="TileMapLayer" parent="." unique_id=644959502]
-tile_map_data = PackedByteArray("AAAMAPX/HwAKAAAAAAAMAPb/HwAKAAEAAAAMAPf/HwAKAAIAAAAQAPX/HwAKAAAAAAAQAPb/HwAKAAEAAAAQAPf/HwAKAAIAAAAQAPj/HwAKAAMAAAARAPX/IAAKAAAAAAARAPb/HwAKAAEAAAARAPf/HwAKAAIAAAARAPj/HwAKAAMAAAALAPX/HwAKAAAAAAALAPb/HwAKAAEAAAALAPf/HwAKAAIAAAAKAPX/IAABAAAAAAASAPX/IAABAAUAAAASAPb/IAABAAYAAAASAPf/IAABAAcAAAASAPj/IAABAAgAAAAKAPb/IAABAAEAAAAKAPf/IAABAAIAAAAKAPT/IAABAAQAAAALAPT/BQAOABQAAAAMAPT/IAAKAAAAAAANAPT/IAAKAAAAAAAOAPT/IAAKAAAAAAANAPX/IAAKAAAAAAAOAPX/IAAKAAAAAAAPAPX/IAAKAAAAAAAPAPT/IAAKAAAAAAAQAPT/IAAKAAAAAAARAPT/BQAXAAsAAAAMAPP/BQANABUAAAALAPP/BQAOAB4AAAANAPP/BQAAAAEAAAAOAPP/BQAFABYAAAAPAPP/BQAXAAwAAAAQAPP/BQAXAAwAAAAMAPL/BQAOABYAAAAOAPL/BQAOABkAAAANAPL/BQAXAAwAAAARAPP/BQAXAAoAAAASAPT/BQAXAAoAAAAKAPj/IAABAAMAAAALAPj/HwAKAAMAAAAMAPj/HwAKAAMAAAAJAPn/BAAWABAAAAAJAPr/BAAXABsAAAAKAPn/BAAAAAEAAAAKAPr/BAAWABUAAAALAPn/BAAAAAEAAAALAPr/BAAWAB0AAAAMAPn/BAAYABYAAAAMAPr/BAAWABUAAAAJAPj/BAAOABYAAAATAPn/BAAWABAAABASAPn/BAAAAAEAABARAPn/BAAAAAEAABAQAPn/BAAYABYAABATAPr/BAAXABsAABASAPr/BAAWABUAABARAPr/BAAWAB0AABAQAPr/BAAWABUAABATAPj/BAAOABkAAAA=")
-tile_set = ExtResource("1_6r2cq")
-
+<<<<<<< Updated upstream
 [node name="Other Props" type="TileMapLayer" parent="." unique_id=430999077]
 z_index = 1
 y_sort_enabled = true
@@ -45,7 +43,39 @@ z_index = 1
 y_sort_enabled = true
 tile_map_data = PackedByteArray("AAANAP3/AAAAAAAAAQAOAP3/AAAAAAAAAQAPAP3/AAAAAAAAAQAOAPf/AAAAAAAAAwA=")
 tile_set = ExtResource("2_4ej0i")
+=======
+[node name="Water" type="TileMapLayer" parent="." unique_id=644959502]
+tile_map_data = PackedByteArray("AAAMAPX/HwAKAAAAAAAMAPb/HwAKAAEAAAAMAPf/HwAKAAIAAAAQAPX/HwAKAAAAAAAQAPb/HwAKAAEAAAAQAPf/HwAKAAIAAAAQAPj/HwAKAAMAAAARAPX/IAAKAAAAAAARAPb/HwAKAAEAAAARAPf/HwAKAAIAAAARAPj/HwAKAAMAAAALAPX/HwAKAAAAAAALAPb/HwAKAAEAAAALAPf/HwAKAAIAAAAKAPX/IAABAAAAAAASAPX/IAABAAUAAAASAPb/IAABAAYAAAASAPf/IAABAAcAAAASAPj/IAABAAgAAAAKAPb/IAABAAEAAAAKAPf/IAABAAIAAAAKAPT/IAABAAQAAAALAPT/BQAOABQAAAAMAPT/IAAKAAAAAAANAPT/IAAKAAAAAAAOAPT/IAAKAAAAAAANAPX/IAAKAAAAAAAOAPX/IAAKAAAAAAAPAPX/IAAKAAAAAAAPAPT/IAAKAAAAAAAQAPT/IAAKAAAAAAARAPT/BQAXAAsAAAAMAPP/BQANABUAAAALAPP/BQAOAB4AAAANAPP/BQAAAAEAAAAOAPP/BQAFABYAAAAPAPP/BQAXAAwAAAAQAPP/BQAXAAwAAAAMAPL/BQAOABYAAAAOAPL/BQAOABkAAAANAPL/BQAXAAwAAAARAPP/BQAXAAoAAAASAPT/BQAXAAoAAAAKAPj/IAABAAMAAAALAPj/HwAKAAMAAAAMAPj/HwAKAAMAAAAJAPn/BAAWABAAAAAJAPr/BAAXABsAAAAKAPn/BAAAAAEAAAAKAPr/BAAWABUAAAALAPn/BAAAAAEAAAALAPr/BAAWAB0AAAAMAPn/BAAYABYAAAAMAPr/BAAWABUAAAAJAPj/BAAOABYAAAATAPn/BAAWABAAABASAPn/BAAAAAEAABARAPn/BAAAAAEAABAQAPn/BAAYABYAABATAPr/BAAXABsAABASAPr/BAAWABUAABARAPr/BAAWAB0AABAQAPr/BAAWABUAABATAPj/BAAOABkAAAAHAPT/AQAkADgAAAAHAPP/AQAkADgAAAAHAPL/AQAkADgAAAAHAPH/AQAkADcAAAAVAPT/AQAoADgAAAAVAPP/AQAoADgAAAAVAPL/AQAoADgAAAAVAPH/AQAoADcAAAAUAPD/AQAnADYAAAAUAPH/AQAnADcAAAAIAPH/AQAlADcAAAAJAPH/AQAmADcAAAAKAPH/AQAnADcAAAALAPH/AQAmADYAAAAMAPH/AQArADcAAAANAPH/AQAsADcAAAAOAPH/AQAtADcAAAAPAPH/AQAmADYAAAAQAPH/AQAmADYAAAARAPH/AQAmADYAAAASAPD/AQAlADYAAAASAPH/AQAlADcAAAATAPD/AQAmADYAAAATAPH/AQAmADcAAAAIAPD/AQAlADYAAAAJAPD/AQAmADYAAAAKAPD/AQAnADYAAAALAPD/AQAoADYAAAAMAPD/AQArADYAAAANAPD/AQAsADYAAAAOAPD/AQAtADYAAAA=")
+tile_set = ExtResource("1_6r2cq")
+
+[node name="Other Props" type="TileMapLayer" parent="." unique_id=430999077]
+z_index = 1
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AAABAP//GgACABwAAAABAP7/GgABABsAAAADAP7/GgADABwAAAASAAAAGgACAB0AAAAVAAkAGgACAB4AAAAUAAgAGgACAB4AAAAOAAgAGgADAB0AAAARAAsAAAAjAB4AAAAQAAsAAAAlACEAAAAPAAoAAAAcABoAAAAOAAoAAAAiABsAAAATAAUAGgABABsAAAAUAAUAGgAGAB4AAAAPAAgAGgAGAB4AABAVAP//GgAKABwAAAD+/wAAGgASAB0AAAARAAoAAAAqABsAAAAQAAoAAAAqAB0AAAAPAAsAAAAbAB0AAAASAAsAAAApABwAAAASAAwAAAAgABwAAAARAAwAAAAcAB4AAAAQAAwAAAAcAB4AAAASAAoAAAAeABsAAAAOAAsAAAAfABsAAAAPAAwAAAAfABsAAAAWAAoAAAAdABoAAAAVAAoAAAAcABoAAAAUAAoAAAAiABwAAAAUAAsAAAAbAB4AAAAVAAsAAAAhABwAAAAWAAsAAAAeAB0AAAA=")
+tile_set = ExtResource("1_6r2cq")
+
+[node name="Interactive" type="TileMapLayer" parent="." unique_id=640233099]
+z_index = 1
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AAANAP3/AAAAAAAAAQAOAP3/AAAAAAAAAQAPAP3/AAAAAAAAAQAOAPf/AAAAAAAAAwASAAYAAAAAAAAAAQATAAYAAAAAAAAAAQAUAAYAAAAAAAAAAQAVAAYAAAAAAAAAAQAWAAYAAAAAAAAAAQAVAAkAAAAAAAAAAQAWAAkAAAAAAAAAAQAPAAkAAAAAAAAAAQAOAAkAAAAAAAAAAQAQAAcAAAAAAAAAAgAVAAgAAAAAAAAAAgAVAAsAAAAAAAAAAgARAAsAAAAAAAAAAgAFAP//AAAAAAAAAgAKAAAAAAAAAAAAAgA=")
+tile_set = ExtResource("2_4ej0i")
 
 [connection signal="body_entered" from="Interactive/Spike" to="Interactive/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@125739" to="Interactive/@Area2D@125739" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@125740" to="Interactive/@Area2D@125740" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@142867" to="Interactive/@Area2D@142867" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@142868" to="Interactive/@Area2D@142868" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147144" to="Interactive/@Area2D@147144" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147145" to="Interactive/@Area2D@147145" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147146" to="Interactive/@Area2D@147146" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147147" to="Interactive/@Area2D@147147" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147148" to="Interactive/@Area2D@147148" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147154" to="Interactive/@Area2D@147154" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147155" to="Interactive/@Area2D@147155" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147156" to="Interactive/@Area2D@147156" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147157" to="Interactive/@Area2D@147157" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/Wood" to="Interactive/Wood" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147158" to="Interactive/@Area2D@147158" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147159" to="Interactive/@Area2D@147159" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147160" to="Interactive/@Area2D@147160" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147161" to="Interactive/@Area2D@147161" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@147162" to="Interactive/@Area2D@147162" method="_on_body_entered"]
+>>>>>>> Stashed changes
