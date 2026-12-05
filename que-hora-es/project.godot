@@ -26,12 +26,10 @@ SceneDatabase="*uid://e6juhs1oiu6h"
 
 window/size/viewport_width=576
 window/size/viewport_height=324
-
 window/size/mode=1
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/size/mode.editor=0
-
 
 [editor_plugins]
 

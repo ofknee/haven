@@ -66,7 +66,7 @@ y_sort_enabled = true
 y_sort_enabled = true
 script = ExtResource("3_8sj3o")
 levels = Array[PackedScene]([ExtResource("17_xpfft"), ExtResource("5_hplon"), ExtResource("6_cnjf0"), ExtResource("7_oqjgx"), ExtResource("8_w87xe")])
-transition = NodePath("../UI/LevelTransition/ColorRect")
+transition = NodePath("../UI/LevelTransition")
 
 [node name="level1" parent="TileMapLayer" unique_id=1572515335 instance=ExtResource("17_xpfft")]
 visible = false
