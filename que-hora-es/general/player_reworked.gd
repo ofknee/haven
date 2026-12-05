@@ -23,14 +23,17 @@ func end_phase(last_position: Vector2) -> void:
 	velocity = Vector2.ZERO
 
 func _physics_process(_delta: float) -> void:
-	if phasing and Input.is_action_just_pressed("ui_accept"):
-		SignalBus.time_finished.emit()
+	if phasing:
+		if Input.is_action_just_pressed("ui_accept"):
+			SignalBus.time_finished.emit()
+	elif Input.is_action_just_pressed("timeo"):
+		SignalBus.dialate_time.emit()
 
 	var dir := Input.get_vector("left", "right", "up", "down")
 	velocity = dir * speed * (speed_boost if phasing else 1.0)
 	move_and_slide()
 	_update_animation(dir)
-	
+
 	update_collisions(sprite.animation)
 
 func _update_animation(dir: Vector2) -> void:
@@ -44,8 +47,8 @@ func _update_animation(dir: Vector2) -> void:
 	else:
 		sprite.flip_h = false
 		sprite.play("up" if dir.y < 0 else "down")
-		
-		
+
+
 func update_collisions(current_anim : String):
 	if current_anim == "up":
 		coll.position.y = collision_pos.y - 20
@@ -55,5 +58,3 @@ func update_collisions(current_anim : String):
 		coll.position.x = collision_pos.x + 25
 	else:
 		coll.position = collision_pos
-		
-	
