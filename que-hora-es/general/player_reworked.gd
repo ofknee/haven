@@ -6,7 +6,8 @@ class_name Player
 @onready var sprite: AnimatedSprite2D = $cat
 @onready var coll : CollisionShape2D = $CollisionShape2D
 @onready var collision_pos : Vector2 = coll.position
-
+@export var max_health := 10
+@onready var health = max_health
 var phasing := false
 
 func _ready() -> void:
@@ -61,3 +62,9 @@ func update_collisions(current_anim : String):
 		coll.position = collision_pos
 		
 	
+func damage(amount: int) -> void:
+	health -= amount
+	print("Ow. new player health: %s" % health)
+	SignalBus.player_health_changed.emit(health, max_health)
+	if health <= 0:
+		SignalBus.player_died.emit()

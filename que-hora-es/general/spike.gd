@@ -2,6 +2,7 @@ extends Area2D
 
 var spikes_up : bool = false
 @onready var anim = $AnimatedSprite2D
+@export var damage := 1
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass
@@ -19,5 +20,7 @@ func activate() -> void:
 				spike.activate()
 
 func _on_body_entered(body: Node2D) -> void:
-	if body.name == "Player":
+	if body is Player:
 		activate()
+		if spikes_up:
+			body.damage(damage)

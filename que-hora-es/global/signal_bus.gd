@@ -12,3 +12,7 @@ signal player_health_changed(current: int, maximum: int)
 signal player_hurt
 @warning_ignore("unused_signal")
 signal player_spawned_at(pos:Vector2)
+@warning_ignore("unused_signal")
+signal player_died()
+@warning_ignore("unused_signal")
+signal player_health_changed(new_health: int, max_health: int)
