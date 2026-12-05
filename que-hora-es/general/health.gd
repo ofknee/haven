@@ -21,7 +21,7 @@ func _update_hearts(health: int, _max_health: int) -> void:
 		var heart := hearts[i]
 		var delay := (shown_health - 1 - i) * DROP_DURATION
 		var tween := create_tween().set_parallel(true)
-		tween.tween_property(heart, "position:y", DROP_DISTANCE, DROP_DURATION).set_delay(delay)
+sd		tween.tween_property(heart, "position:y", DROP_DISTANCE, DROP_DURATION).set_delay(delay)
 		tween.tween_property(heart, "modulate:a", 0.0, DROP_DURATION).set_delay(delay)
 		drop_tweens[i] = tween
 
