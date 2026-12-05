@@ -12,4 +12,3 @@ func _on_body_entered(body: Node2D) -> void:
 	Global.increment_level.emit.call_deferred(1)
 	print("Portal fired: ", get_instance_id())
 	
-
