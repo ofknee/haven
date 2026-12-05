@@ -3,6 +3,10 @@
 [ext_resource type="TileSet" uid="uid://bm4afay5iq6fq" path="res://assets/new tileset/asset packs/Epic RPG World - Ancient Ruins/Tilesets/Ancient Ruins.tres" id="1_6r2cq"]
 [ext_resource type="Script" uid="uid://tjewr0qpnial" path="res://global/level.gd" id="1_ypr4c"]
 [ext_resource type="TileSet" uid="uid://b7dciyk42en35" path="res://resources/scene.tres" id="2_4ej0i"]
+[ext_resource type="Script" uid="uid://b4t8tj2w1uipq" path="res://general/levels/next_level_area.gd" id="4_a7oyw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gkedh"]
+size = Vector2(80, 94)
 
 [node name="level1" type="Node2D" unique_id=914184633 node_paths=PackedStringArray("spawnpoint")]
 y_sort_enabled = true
@@ -44,6 +48,19 @@ tile_set = ExtResource("2_4ej0i")
 
 [node name="SpawnPoint" type="Marker2D" parent="." unique_id=1047060956]
 
+[node name="NextLevelArea" type="Area2D" parent="." unique_id=651919957]
+position = Vector2(361, 6)
+script = ExtResource("4_a7oyw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NextLevelArea" unique_id=1551008081]
+shape = SubResource("RectangleShape2D_gkedh")
+
+[node name="ColorRect" type="ColorRect" parent="NextLevelArea" unique_id=20338835]
+offset_left = -20.0
+offset_top = -18.0
+offset_right = 20.0
+offset_bottom = 22.0
+
 [connection signal="body_entered" from="Interactive/Spike" to="Interactive/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@59273" to="Interactive/@Area2D@59273" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@59274" to="Interactive/@Area2D@59274" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@68272" to="Interactive/@Area2D@68272" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@68273" to="Interactive/@Area2D@68273" method="_on_body_entered"]

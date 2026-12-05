@@ -23,3 +23,6 @@ func get_scene(scene:Scene) -> PackedScene:
 	else: 
 		print("Failed to get scene #(%s), returning scene#(%s)" % [scene, DEFAULT_SCENE])
 		return scenes.get(DEFAULT_SCENE)
+
+func get_num_levels() -> int:
+	return scenes.keys().size()

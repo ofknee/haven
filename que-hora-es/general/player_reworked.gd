@@ -1,4 +1,5 @@
 extends CharacterBody2D
+class_name Player
 
 @export var speed := 100.0
 @export var speed_boost := 1.5
