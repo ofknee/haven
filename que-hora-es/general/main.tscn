@@ -70,6 +70,7 @@ transition = NodePath("../UI/LevelTransition")
 
 [node name="level1" parent="TileMapLayer" unique_id=1572515335 instance=ExtResource("17_xpfft")]
 visible = false
+script = null
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=902821499]
 physics_interpolation_mode = 1
