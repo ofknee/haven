@@ -3,8 +3,8 @@ class_name Player
 
 @export var instructions_popup: Control
 
-@export var speed := 100.0
-@export var speed_boost := 1.0
+@export var speed := 50.0
+@export var speed_boost := 1.5
 @onready var sprite: AnimatedSprite2D = $cat
 @onready var coll : CollisionShape2D = $CollisionShape2D
 @onready var sprite_pos : Vector2 = sprite.position
