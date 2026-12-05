@@ -67,7 +67,7 @@ tile_set = ExtResource("1_6r2cq")
 [node name="Interactive2" type="TileMapLayer" parent="." unique_id=219130723]
 z_index = 1
 y_sort_enabled = true
-tile_map_data = PackedByteArray("AAANAP3/AAAAAAAAAQAOAP3/AAAAAAAAAQAPAP3/AAAAAAAAAQAOAPf/AAAAAAAAAwASAAYAAAAAAAAAAQATAAYAAAAAAAAAAQAUAAYAAAAAAAAAAQAVAAYAAAAAAAAAAQAWAAYAAAAAAAAAAQAVAAkAAAAAAAAAAQAWAAkAAAAAAAAAAQAPAAkAAAAAAAAAAQAOAAkAAAAAAAAAAQAQAAcAAAAAAAAAAgAVAAgAAAAAAAAAAgAVAAsAAAAAAAAAAgARAAsAAAAAAAAAAgAFAP//AAAAAAAAAgAKAAAAAAAAAAAAAgA=")
+tile_map_data = PackedByteArray("AAANAP3/AAAAAAAAAQAOAP3/AAAAAAAAAQAPAP3/AAAAAAAAAQAOAPf/AAAAAAAAAwASAAYAAAAAAAAAAQATAAYAAAAAAAAAAQAUAAYAAAAAAAAAAQAVAAYAAAAAAAAAAQAWAAYAAAAAAAAAAQAVAAkAAAAAAAAAAQAWAAkAAAAAAAAAAQAPAAkAAAAAAAAAAQAOAAkAAAAAAAAAAQAQAAcAAAAAAAAAAgAVAAgAAAAAAAAAAgAVAAsAAAAAAAAAAgARAAsAAAAAAAAAAgAEAAEAAAAAAAAAAgAKAP7/AAAAAAAAAgA=")
 tile_set = ExtResource("2_4ej0i")
 
 [node name="SpawnPoint" type="Marker2D" parent="." unique_id=1047060956]
@@ -149,23 +149,23 @@ text = "and Space to bounce back"
 fit_content = true
 
 [connection signal="body_entered" from="Interactive/Spike" to="Interactive/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@86406" to="Interactive/@Area2D@86406" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@86407" to="Interactive/@Area2D@86407" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@141379" to="Interactive/@Area2D@141379" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive/@Area2D@141380" to="Interactive/@Area2D@141380" method="_on_body_entered"]
 [connection signal="body_entered" from="Interactive2/Spike" to="Interactive2/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86408" to="Interactive2/@Area2D@86408" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86409" to="Interactive2/@Area2D@86409" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86410" to="Interactive2/@Area2D@86410" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86411" to="Interactive2/@Area2D@86411" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86412" to="Interactive2/@Area2D@86412" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86413" to="Interactive2/@Area2D@86413" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86414" to="Interactive2/@Area2D@86414" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86415" to="Interactive2/@Area2D@86415" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86416" to="Interactive2/@Area2D@86416" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86417" to="Interactive2/@Area2D@86417" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86418" to="Interactive2/@Area2D@86418" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141381" to="Interactive2/@Area2D@141381" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141382" to="Interactive2/@Area2D@141382" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141383" to="Interactive2/@Area2D@141383" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141384" to="Interactive2/@Area2D@141384" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141385" to="Interactive2/@Area2D@141385" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141386" to="Interactive2/@Area2D@141386" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141387" to="Interactive2/@Area2D@141387" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141388" to="Interactive2/@Area2D@141388" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141389" to="Interactive2/@Area2D@141389" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141390" to="Interactive2/@Area2D@141390" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141391" to="Interactive2/@Area2D@141391" method="_on_body_entered"]
 [connection signal="body_entered" from="Interactive2/Wood" to="Interactive2/Wood" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86419" to="Interactive2/@Area2D@86419" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86420" to="Interactive2/@Area2D@86420" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86421" to="Interactive2/@Area2D@86421" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86422" to="Interactive2/@Area2D@86422" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@86423" to="Interactive2/@Area2D@86423" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141392" to="Interactive2/@Area2D@141392" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141393" to="Interactive2/@Area2D@141393" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@141394" to="Interactive2/@Area2D@141394" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@142241" to="Interactive2/@Area2D@142241" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactive2/@Area2D@142242" to="Interactive2/@Area2D@142242" method="_on_body_entered"]
