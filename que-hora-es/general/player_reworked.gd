@@ -12,6 +12,10 @@ class_name Player
 @onready var health = max_health
 var phasing := false
 
+var spike_contacts := 0
+var hit_by_spikes := false
+
+
 func _ready() -> void:
 	SignalBus.dialate_time.connect(start_phase)
 	SignalBus.revert.connect(end_phase)
@@ -19,8 +23,10 @@ func _ready() -> void:
 		self.global_position = spawn_pos
 	)
 
+
 func start_phase() -> void:
 	phasing = true
+
 
 func end_phase(last_position: Vector2) -> void:
 	if not phasing:
@@ -28,6 +34,7 @@ func end_phase(last_position: Vector2) -> void:
 	phasing = false
 	global_position = last_position
 	velocity = Vector2.ZERO
+
 
 func _physics_process(_delta: float) -> void:
 	if is_instance_valid(instructions_popup) and instructions_popup.is_visible_in_tree():
@@ -45,6 +52,7 @@ func _physics_process(_delta: float) -> void:
 	_update_animation(dir)
 
 	update_collisions(sprite.animation)
+
 
 func _update_animation(dir: Vector2) -> void:
 	if dir == Vector2.ZERO:
@@ -76,3 +84,25 @@ func damage(amount: int) -> void:
 	SignalBus.player_health_changed.emit(health, max_health)
 	if health <= 0:
 		SignalBus.player_died.emit()
+
+
+func enter_spikes() -> void:
+	spike_contacts += 1
+
+
+func exit_spikes() -> void:
+	spike_contacts = maxi(spike_contacts - 1, 0)
+	_reset_spike_hit.call_deferred()
+
+
+func _reset_spike_hit() -> void:
+	if spike_contacts == 0:
+		hit_by_spikes = false
+
+
+func take_spike_hit(amount: int) -> void:
+	if hit_by_spikes:
+		return
+
+	hit_by_spikes = true
+	damage(amount)
