@@ -129,6 +129,7 @@ mouse_filter = 2
 theme_override_constants/margin_top = 12
 
 [node name="ProgressBar" type="TextureProgressBar" parent="UI/HUD/TimeTimer" unique_id=653295992]
+visible = false
 layout_mode = 2
 mouse_filter = 2
 value = 100.0

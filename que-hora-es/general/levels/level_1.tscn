@@ -3,12 +3,8 @@
 [ext_resource type="TileSet" uid="uid://bm4afay5iq6fq" path="res://assets/new tileset/asset packs/Epic RPG World - Ancient Ruins/Tilesets/Ancient Ruins.tres" id="1_6r2cq"]
 [ext_resource type="Script" uid="uid://tjewr0qpnial" path="res://global/level.gd" id="1_ypr4c"]
 [ext_resource type="TileSet" uid="uid://b7dciyk42en35" path="res://resources/scene.tres" id="2_4ej0i"]
-[ext_resource type="Script" uid="uid://b4t8tj2w1uipq" path="res://general/levels/next_level_area.gd" id="4_a7oyw"]
-[ext_resource type="Texture2D" uid="uid://t6u6wncf8d4s" path="res://exports/v1/index.icon.png" id="5_dt1jo"]
+[ext_resource type="PackedScene" uid="uid://bc8kewq2g1inl" path="res://general/levels/next_level_area.tscn" id="4_dt1jo"]
 [ext_resource type="FontFile" uid="uid://blqbusty1lapl" path="res://assets/ui/Sprout Lands - UI Pack - Basic pack/fonts/pixelFont-7-8x14-sproutLands.ttf" id="6_fln7n"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_gkedh"]
-size = Vector2(70, 68)
 
 [node name="level1" type="Node2D" unique_id=914184633 node_paths=PackedStringArray("spawnpoint")]
 y_sort_enabled = true
@@ -73,20 +69,8 @@ tile_set = ExtResource("2_4ej0i")
 
 [node name="SpawnPoint" type="Marker2D" parent="." unique_id=1047060956]
 
-[node name="NextLevelArea" type="Area2D" parent="." unique_id=651919957]
+[node name="NextLevelArea" parent="." unique_id=278443482 instance=ExtResource("4_dt1jo")]
 position = Vector2(463, -287)
-script = ExtResource("4_a7oyw")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="NextLevelArea" unique_id=1551008081]
-shape = SubResource("RectangleShape2D_gkedh")
-
-[node name="TextureRect" type="TextureRect" parent="NextLevelArea" unique_id=2076848934]
-offset_left = -35.0
-offset_top = -33.0
-offset_right = 93.0
-offset_bottom = 95.0
-scale = Vector2(0.5334086, 0.5334086)
-texture = ExtResource("5_dt1jo")
 
 [node name="lables" type="Node2D" parent="." unique_id=1076195394]
 
@@ -148,23 +132,3 @@ theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
 theme_override_fonts/normal_font = ExtResource("6_fln7n")
 text = "and Space to bounce back"
 fit_content = true
-
-[connection signal="body_entered" from="Interactive/Spike" to="Interactive/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@155632" to="Interactive/@Area2D@155632" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive/@Area2D@155633" to="Interactive/@Area2D@155633" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/Spike" to="Interactive2/Spike" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155634" to="Interactive2/@Area2D@155634" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155635" to="Interactive2/@Area2D@155635" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155636" to="Interactive2/@Area2D@155636" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155637" to="Interactive2/@Area2D@155637" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/Wood" to="Interactive2/Wood" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155642" to="Interactive2/@Area2D@155642" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155643" to="Interactive2/@Area2D@155643" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155644" to="Interactive2/@Area2D@155644" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155645" to="Interactive2/@Area2D@155645" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155646" to="Interactive2/@Area2D@155646" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155647" to="Interactive2/@Area2D@155647" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155648" to="Interactive2/@Area2D@155648" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@155649" to="Interactive2/@Area2D@155649" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@161547" to="Interactive2/@Area2D@161547" method="_on_body_entered"]
-[connection signal="body_entered" from="Interactive2/@Area2D@161548" to="Interactive2/@Area2D@161548" method="_on_body_entered"]

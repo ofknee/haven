@@ -7,7 +7,7 @@ class_name Player
 @export var speed_boost := 1.5
 @onready var sprite: AnimatedSprite2D = $cat
 @onready var coll : CollisionShape2D = $CollisionShape2D
-@onready var collision_pos : Vector2 = coll.position
+@onready var sprite_pos : Vector2 = sprite.position
 @export var max_health := 10
 @onready var health = max_health
 var phasing := false
@@ -69,13 +69,13 @@ func _update_animation(dir: Vector2) -> void:
 
 func update_collisions(current_anim : String):
 	if current_anim == "up":
-		coll.position.y = collision_pos.y - 20
-		coll.position.x = collision_pos.x
+		sprite.position.y = sprite_pos.y + 20
+		sprite.position.x = sprite_pos.x
 	elif sprite.flip_h == true:
-		coll.position.y = collision_pos.y
-		coll.position.x = collision_pos.x + 25
+		sprite.position.y = sprite_pos.y
+		sprite.position.x = sprite_pos.x - 25
 	else:
-		coll.position = collision_pos
+		sprite.position = sprite_pos
 
 
 func damage(amount: int) -> void:

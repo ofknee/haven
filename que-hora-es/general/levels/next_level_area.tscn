@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bc8kewq2g1inl"]
+
+[ext_resource type="Script" uid="uid://b4t8tj2w1uipq" path="res://general/levels/next_level_area.gd" id="1_wqnnk"]
+[ext_resource type="Texture2D" uid="uid://t6u6wncf8d4s" path="res://exports/v1/index.icon.png" id="2_qepcp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gkedh"]
+size = Vector2(70, 68)
+
+[node name="NextLevelArea" type="Area2D" unique_id=278443482]
+script = ExtResource("1_wqnnk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=328829471]
+shape = SubResource("RectangleShape2D_gkedh")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1100188188]
+offset_left = -35.0
+offset_top = -33.0
+offset_right = 93.0
+offset_bottom = 95.0
+scale = Vector2(0.5334086, 0.5334086)
+texture = ExtResource("2_qepcp")
+metadata/_edit_use_anchors_ = true
