@@ -25,9 +25,14 @@ Global="*uid://85y13nrqlgla"
 
 window/size/viewport_width=576
 window/size/viewport_height=324
+<<<<<<< Updated upstream
 window/size/mode=1
+=======
+window/size/mode=2
+>>>>>>> Stashed changes
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+window/size/mode.editor=2
 
 [editor_plugins]
 
