@@ -7,13 +7,13 @@
 [ext_resource type="Script" uid="uid://bhexx6mj1xv3q" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd" id="4_cwgdg"]
 [ext_resource type="PackedScene" uid="uid://doy3ne58gjaqf" path="res://general/levels/level_2.tscn" id="5_hplon"]
 [ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="5_t36mh"]
-[ext_resource type="PackedScene" uid="uid://8tcdyn3p12d0" path="res://general/levels/level_3.tscn" id="6_cnjf0"]
+[ext_resource type="PackedScene" uid="uid://kdjnrp46owro" path="res://general/levels/level_3.tscn" id="6_cnjf0"]
 [ext_resource type="Texture2D" uid="uid://cuqb1nwkf4nnh" path="res://assets/ProgressBar/StraightBars_Spritesheet.png" id="6_cwgdg"]
 [ext_resource type="PackedScene" uid="uid://ca6mrwyjifsj3" path="res://general/levels/level_4.tscn" id="7_oqjgx"]
 [ext_resource type="Script" uid="uid://dxsmmi1upr6ug" path="res://general/progress_bar.gd" id="7_t36mh"]
 [ext_resource type="Script" uid="uid://c4aq2o0tn2eej" path="res://general/ghost.gd" id="8_0vfjo"]
 [ext_resource type="Script" uid="uid://cci6d5jy10lp6" path="res://general/popup_instructions.gd" id="8_s7w8m"]
-[ext_resource type="PackedScene" uid="uid://ctpgilqf5q8da" path="res://general/levels/level_5.tscn" id="8_w87xe"]
+[ext_resource type="PackedScene" uid="uid://b2rul00k2xi61" path="res://general/levels/level_5.tscn" id="8_w87xe"]
 [ext_resource type="Texture2D" uid="uid://1vftfbk5u0ao" path="res://assets/ui/Sprout Lands - UI Pack - Basic pack/emojis-free/emoji style ui/inventory_Light_example_2.png" id="8_yvgs8"]
 [ext_resource type="FontFile" uid="uid://blqbusty1lapl" path="res://assets/ui/Sprout Lands - UI Pack - Basic pack/fonts/pixelFont-7-8x14-sproutLands.ttf" id="9_x0v65"]
 [ext_resource type="Texture2D" uid="uid://bq4v41o5ag3xb" path="res://assets/ui/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Sprite sheet for Basic Pack.png" id="11_6c2sp"]
@@ -62,10 +62,11 @@ autoplay = true
 unique_name_in_owner = true
 y_sort_enabled = true
 
-[node name="TileMapLayer" type="Node2D" parent="." unique_id=1602380198]
+[node name="TileMapLayer" type="Node2D" parent="." unique_id=1602380198 node_paths=PackedStringArray("transition")]
 y_sort_enabled = true
 script = ExtResource("3_8sj3o")
 levels = Array[PackedScene]([ExtResource("17_xpfft"), ExtResource("5_hplon"), ExtResource("6_cnjf0"), ExtResource("7_oqjgx"), ExtResource("8_w87xe")])
+transition = NodePath("../UI/LevelTransition")
 
 [node name="level1" parent="TileMapLayer" unique_id=1572515335 instance=ExtResource("17_xpfft")]
 visible = false
@@ -94,7 +95,7 @@ metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1358648128]
 
-[node name="Control" type="Control" parent="UI" unique_id=1947777376]
+[node name="HUD" type="Control" parent="UI" unique_id=1947777376]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -103,7 +104,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="TimeTimer" type="MarginContainer" parent="UI/Control" unique_id=166965618]
+[node name="TimeTimer" type="MarginContainer" parent="UI/HUD" unique_id=166965618]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -115,7 +116,7 @@ grow_horizontal = 2
 mouse_filter = 2
 theme_override_constants/margin_top = 12
 
-[node name="ProgressBar" type="TextureProgressBar" parent="UI/Control/TimeTimer" unique_id=653295992]
+[node name="ProgressBar" type="TextureProgressBar" parent="UI/HUD/TimeTimer" unique_id=653295992]
 layout_mode = 2
 mouse_filter = 2
 value = 100.0
@@ -130,12 +131,12 @@ texture_over = SubResource("AtlasTexture_8o121")
 texture_progress = SubResource("AtlasTexture_q1nve")
 script = ExtResource("7_t36mh")
 
-[node name="Timer" type="Timer" parent="UI/Control/TimeTimer/ProgressBar" unique_id=1169884365]
+[node name="Timer" type="Timer" parent="UI/HUD/TimeTimer/ProgressBar" unique_id=1169884365]
 process_callback = 0
 wait_time = 5.0
 ignore_time_scale = true
 
-[node name="PopupInstructions" type="MarginContainer" parent="UI/Control" unique_id=62129837]
+[node name="PopupInstructions" type="MarginContainer" parent="UI/HUD" unique_id=62129837]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -152,7 +153,7 @@ theme_override_constants/margin_bottom = 15
 script = ExtResource("8_s7w8m")
 text_list = Array[String](["I used to live in a clock... until the particle accelerator next door exploded.", "Now, I experience time differently and can manipulate relativity to move faster than time.", "Be careful! When my ability runs out, I return to my \"real-time\" self.", "Collect wood chips to rebuild my clock!", "Don't get trapped, dont die (we cats don't actually have 9 lives...), and good luck!!"])
 
-[node name="NinePatchRect" type="NinePatchRect" parent="UI/Control/PopupInstructions" unique_id=1262366837]
+[node name="NinePatchRect" type="NinePatchRect" parent="UI/HUD/PopupInstructions" unique_id=1262366837]
 layout_mode = 2
 texture = ExtResource("8_yvgs8")
 region_rect = Rect2(4, 24, 294, 69)
@@ -161,7 +162,7 @@ patch_margin_top = 15
 patch_margin_right = 15
 patch_margin_bottom = 15
 
-[node name="MarginContainer" type="MarginContainer" parent="UI/Control/PopupInstructions/NinePatchRect" unique_id=754815332]
+[node name="MarginContainer" type="MarginContainer" parent="UI/HUD/PopupInstructions/NinePatchRect" unique_id=754815332]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -173,7 +174,7 @@ theme_override_constants/margin_top = 15
 theme_override_constants/margin_right = 15
 theme_override_constants/margin_bottom = 15
 
-[node name="RichTextLabel" type="RichTextLabel" parent="UI/Control/PopupInstructions/NinePatchRect/MarginContainer" unique_id=62157699]
+[node name="RichTextLabel" type="RichTextLabel" parent="UI/HUD/PopupInstructions/NinePatchRect/MarginContainer" unique_id=62157699]
 texture_filter = 1
 layout_mode = 2
 theme_override_colors/default_color = Color(0.56, 0.36848, 0.24080001, 1)
@@ -190,7 +191,7 @@ text = "Testing Testing 1 2 3
 there once was a cat named philly and it was evil and timeo"
 vertical_alignment = 1
 
-[node name="ExitButton" type="TextureButton" parent="UI/Control/PopupInstructions" unique_id=1498415230]
+[node name="ExitButton" type="TextureButton" parent="UI/HUD/PopupInstructions" unique_id=1498415230]
 layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 0
@@ -199,6 +200,24 @@ offset_transform_position = Vector2(-10, -10)
 shortcut = SubResource("Shortcut_4srqi")
 texture_normal = SubResource("AtlasTexture_teyov")
 texture_pressed = SubResource("AtlasTexture_4rilo")
+
+[node name="LevelTransition" type="Control" parent="UI" unique_id=327290509]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="UI/LevelTransition" unique_id=77306503]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
 
 [node name="Ghost" type="Node2D" parent="." unique_id=376190932 node_paths=PackedStringArray("player_sprite")]
 modulate = Color(1.836, 4.144, 3.837, 0.714)
@@ -212,7 +231,8 @@ sprite_frames = ExtResource("14_8sj3o")
 animation = &"down"
 
 [node name="CanvasLayer" parent="." unique_id=1488366219 instance=ExtResource("14_mcu5j")]
+visible = false
 
-[connection signal="pressed" from="UI/Control/PopupInstructions/ExitButton" to="UI/Control/PopupInstructions" method="_on_exit_button_pressed"]
+[connection signal="pressed" from="UI/HUD/PopupInstructions/ExitButton" to="UI/HUD/PopupInstructions" method="_on_exit_button_pressed"]
 
 [editable path="Player"]

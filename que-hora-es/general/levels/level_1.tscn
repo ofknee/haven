@@ -1,10 +1,19 @@
 [gd_scene format=4 uid="uid://b1fdba0eysqiy"]
 
 [ext_resource type="TileSet" uid="uid://bm4afay5iq6fq" path="res://assets/new tileset/asset packs/Epic RPG World - Ancient Ruins/Tilesets/Ancient Ruins.tres" id="1_6r2cq"]
+[ext_resource type="Script" uid="uid://tjewr0qpnial" path="res://global/level.gd" id="1_ypr4c"]
 [ext_resource type="TileSet" uid="uid://b7dciyk42en35" path="res://resources/scene.tres" id="2_4ej0i"]
+[ext_resource type="Script" uid="uid://b4t8tj2w1uipq" path="res://general/levels/next_level_area.gd" id="4_a7oyw"]
+[ext_resource type="Texture2D" uid="uid://t6u6wncf8d4s" path="res://exports/v1/index.icon.png" id="5_dt1jo"]
 
-[node name="level1" type="Node2D" unique_id=1572515335]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gkedh"]
+size = Vector2(70, 68)
+
+[node name="level1" type="Node2D" unique_id=914184633 node_paths=PackedStringArray("spawnpoint")]
 y_sort_enabled = true
+script = ExtResource("1_ypr4c")
+spawnpoint = NodePath("SpawnPoint")
+metadata/_custom_type_script = "uid://tjewr0qpnial"
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=744263353]
 custom_maximum_size = Vector2(10000, 10000)
@@ -81,3 +90,19 @@ tile_set = ExtResource("2_4ej0i")
 [connection signal="body_entered" from="Interactive2/@Area2D@148827" to="Interactive2/@Area2D@148827" method="_on_body_entered"]
 [connection signal="body_entered" from="Interactive2/@Area2D@148828" to="Interactive2/@Area2D@148828" method="_on_body_entered"]
 [connection signal="body_entered" from="Interactive2/@Area2D@148829" to="Interactive2/@Area2D@148829" method="_on_body_entered"]
+[node name="SpawnPoint" type="Marker2D" parent="." unique_id=1047060956]
+
+[node name="NextLevelArea" type="Area2D" parent="." unique_id=651919957]
+position = Vector2(361, 6)
+script = ExtResource("4_a7oyw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NextLevelArea" unique_id=1551008081]
+shape = SubResource("RectangleShape2D_gkedh")
+
+[node name="TextureRect" type="TextureRect" parent="NextLevelArea" unique_id=2076848934]
+offset_left = -35.0
+offset_top = -33.0
+offset_right = 93.0
+offset_bottom = 95.0
+scale = Vector2(0.5334086, 0.5334086)
+texture = ExtResource("5_dt1jo")
